@@ -1,17 +1,19 @@
-Babun currently lacks 64-bit support. While such support [appears](https://github.com/babun/babun/issues/405#issuecomment-126220703) to be in the works, stable 64-bit support is probably several months to years (_not kidding_) away.
+Babun [officially lacks](https://github.com/babun/babun/issues/405) 64-bit support.
+
+Cygwin itself only [recently stabilized](https://www.cygwin.com/ml/cygwin-announce/2013-07/msg00030.html) 64-bit support – a self-sacrificial act of superheroic volunteerism that should have happened sooner but, for all the standard reasons, didn't. **[Read:** _no money; no time._**]**
 
 ## I Wants My 64-bit and I Wants It Now
 
-Until 64-bit support is officially complete, users requiring such support are recommended to either:
+While in the gestational planning stages, a 64-bit Babun release is probably several months to years (_not kidding_) away. Until that utopic Elysium of unicycle-riding unicorns finally arrives, users requiring 64-bit support are recommended to either:
 
-* **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official installer](https://www.cygwin.com/setup-x86_64.exe). While Babun will _not_ be available, Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
+* **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official installer](https://www.cygwin.com/setup-x86_64.exe). While Babun will be unavailable, Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
 * **(_Not_ recommended.)** Manually install a new 64-bit Cygwin environment supporting Babun via the [unofficial instructions below](). Babun will continue to be available in an unsupported manner liable to catastrophically fail and take all of your hard-fought data with it in a blazing fireball of glory. This approach is recommended _only_ for seasoned CLI veterans. (You know who you are. If the surnames Stallman and Torvalds mean nothing to you, this option isn't for you.)
 
 ## I Choose the Hard Way
 
-Although _not_ recommended, manually installing a new 64-bit Cygwin environment supporting Babun is feasible (as of this writing, anyway). The following instructions assume Babun to have been installed by the Administrator user to `C:\Documents and Settings\Administrator\.babun\cygwin`. If this is _not_ the case, modify the instructions below accordingly.
+Although _not_ recommended, manually installing a new 64-bit Cygwin environment supporting Babun is feasible (as of this writing, anyway). The following instructions assume Babun to have been installed by the Administrator user to `C:\Documents and Settings\Administrator\.babun\cygwin`. If that is _not_ the case, modify the instructions below accordingly.
 
-Gird thy loins... for we tread through dark waters.
+Gird thy loins... for we tread through dark and probably polluted waters.
 
 1. If Babun has already been installed:
    1. Close all Babun processes, including all open shells and terminals.
