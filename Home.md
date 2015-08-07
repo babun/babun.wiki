@@ -1,0 +1,6 @@
+Welcome to the Babun wiki!
+
+## I Want To...
+
+* Install a [[64-bit version|64-bit]] of Babun.
+* Install Babun into an [[existing Cygwin installation|64-bit]].
