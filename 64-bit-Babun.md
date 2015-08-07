@@ -4,21 +4,21 @@ Cygwin itself only [recently stabilized](https://www.cygwin.com/ml/cygwin-announ
 
 ## I Wants My 64-bit and I Wants It Now
 
-While in the gestational planning stages, a 64-bit Babun release is probably several months to years (_not kidding_) away. Until that utopic Elysium of unicycle-riding unicorns finally arrives, users requiring 64-bit support are recommended to either:
+While in the gestational planning stages, an official 64-bit Babun release is probably several months to years (_not kidding_) away. Until that utopic Elysium of unicycle-riding unicorns arrives, users requiring 64-bit support are recommended to either:
 
-* **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official installer](https://www.cygwin.com/setup-x86_64.exe). While Babun will be unavailable, Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
-* **(_Not_ recommended.)** Manually install a new 64-bit Cygwin environment supporting Babun via the [unofficial instructions below](). Babun will continue to be available in an unsupported manner liable to catastrophically fail and take all of your hard-fought data with it in a blazing fireball of glory. This approach is recommended _only_ for seasoned CLI veterans. (You know who you are. If the surnames Stallman and Torvalds mean nothing to you, this option isn't for you.)
+* **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official 64-bit Cygwin installer](https://www.cygwin.com/setup-x86_64.exe). Babun won't be available, of course, but Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
+* **(_Not recommended_.)** Manually install a new 64-bit Cygwin environment supporting Babun via the [[unofficial instructions below|#i-choose-the-hard-way]]. Babun will remain available in an unsupported manner liable to catastrophically fail and take all of your hard-earned data with it in a blazing fireball of glory. This approach is recommended _only_ for seasoned CLI veterans. (You know who you are. If the esteemed surnames Stallman and Torvalds mean nothing to you, this ain't you, babe. Don't feel bad.)
 
 ## I Choose the Hard Way
 
-Although _not_ recommended, manually installing a new 64-bit Cygwin environment supporting Babun is feasible (as of this writing, anyway). The following instructions assume Babun to have been installed by the Administrator user to `C:\Documents and Settings\Administrator\.babun\cygwin`. If that is _not_ the case, modify the instructions below accordingly.
+While _not_ recommended, manually installing a new 64-bit Cygwin environment supporting Babun is feasible. Gird thy loins, intrepid simian, for we tread through dark and egregiously polluted waters.
 
-Gird thy loins... for we tread through dark and probably polluted waters.
+The following instructions assume Babun to have been installed by the Administrator user to `C:\Documents and Settings\Administrator\.babun`. That's usually the case. If that is _not_ the case on your machine, modify the instructions below accordingly:
 
 1. If Babun has already been installed:
    1. Close all Babun processes, including all open shells and terminals.
-   1. Open the Windows Task Manager (e.g., with the traditional three-finger <Ctrl-Alt-Delete> salute).
-   1. Kill all running Babun daemons, identifiable by the telltale suffix `" *32"` (e.g., `ssh-agent.exe *32`, a standard Babun daemon for SSH users).
+   1. Open the Windows Task Manager (e.g., via the traditional three-finger \<_Ctrl-Alt-Delete_\> salute).
+   1. Kill all running Babun daemons, typically identifiable by the telltale suffix `" *32"` (e.g., `"ssh-agent.exe *32"`, a common Babun daemon for SSH users).
    1. Close the Windows Task Manager.
 1. Else:
    1. Download and run the [official 32-bit Babun installer](http://projects.reficio.org/babun/download).
