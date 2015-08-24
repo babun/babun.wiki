@@ -86,7 +86,7 @@ The following instructions also apply to users manually installing Babun into ex
 
 1. Update installed cygwin version for babun:
 
-                $ uname -r | cut -d\( -f1 > $babun/installed/cygwin
+		$ uname -r | cut -d\( -f1 > $babun/installed/cygwin
 
 1. Close the 64-bit Cygwin terminal.
 1. Open a 64-bit Babun terminal (e.g., by double-clicking the existing `babun` icon previously installed to the desktop).		
@@ -100,10 +100,10 @@ The following instructions also apply to users manually installing Babun into ex
 
 If you see the message below when executing `pact install`, make sure that `$babun/installed/cygwin` contains the correct cygwin version.
 
-$ pact install
--------------------------------------------------------------------------------
-CRITICAL: The underlying Cygwin version is outdated!
-It's forbidden to install new packages as they may fail to work.
-Execute 'babun update' and follow the instructions to update Cygwin.
-If you know what you are doing add '--force' flag to proceed.
--------------------------------------------------------------------------------
+    $ pact install
+    -------------------------------------------------------------------------------
+    CRITICAL: The underlying Cygwin version is outdated!
+    It's forbidden to install new packages as they may fail to work.
+    Execute 'babun update' and follow the instructions to update Cygwin.
+    If you know what you are doing add '--force' flag to proceed.
+    -------------------------------------------------------------------------------
