@@ -84,24 +84,20 @@ The following instructions also apply to users manually installing Babun into ex
 
 		$ echo 'export CYGWIN_VERSION=x86_64' >> ~/.babunrc
 
+1. Update installed cygwin version for babun:
+                $ uname -r | cut -d\( -f1 > $babun/installed/cygwin
+
 1. Close the 64-bit Cygwin terminal.
 1. Open a 64-bit Babun terminal (e.g., by double-clicking the existing `babun` icon previously installed to the desktop).		
 1. Install all remaining core Babun packages. This includes `gcc`, whose package name has changed from simply `gcc` to `gcc-core` in newer Cygwin versions and hence _must_ be explicitly passed as a separate argument:
 
-        $ pact install --force gcc-core $(cat /usr/local/etc/babun/source/babun-packages/conf/cygwin.x86.packages | tr '\n' ' ')		
+        $ pact install gcc-core $(cat /usr/local/etc/babun/source/babun-packages/conf/cygwin.x86.packages | tr '\n' ' ')		
 		
 **Congratulations.** Your sanity may be spent, but you now sport an insane 64-bit Babun environment.
 
 ## What Could Possibly Go Wrong?
 
-While the above process _does_ suffice to install a mildly working 64-bit version of Babun, the following permanent caveats apply:
-
-### `pact install --force`
-
-**The `--force` option _must_ be passed to every `pact install` command,** as demonstrated above. Failing to do so will result in the following fatal error:
-
-```
-# Never do this.
+If you see the message below when executing `pact install`, make sure that `$babun/installed/cygwin` contains the correct cygwin version.
 $ pact install
 -------------------------------------------------------------------------------
 CRITICAL: The underlying Cygwin version is outdated!
@@ -109,11 +105,3 @@ It's forbidden to install new packages as they may fail to work.
 Execute 'babun update' and follow the instructions to update Cygwin.
 If you know what you are doing add '--force' flag to proceed.
 -------------------------------------------------------------------------------
-
-# Instead, do this.
-$ pact install --force                                                                   ~
-CRITICAL: The underlying Cygwin version is outdated! Force option enabled - continuing!
-Nothing to do, exiting
-```
-
-For stability, `pact` enforces a version of Cygwin known to work with Babun. Unfortunately, `pact` misidentifies _any_ version of Cygwin other than its enforced version as "outdated" – even if the former is substantially newer than the latter. For our purposes, this error is safely ignorable.
