@@ -56,7 +56,7 @@ The following instructions also apply to users manually installing Babun into ex
 1. Open a 64-bit Cygwin terminal (e.g., by double-clicking the new `Cygwin64 Terminal` icon installed to the desktop).
 1. Copy all user-specific dotfiles and dot directories from the 32- to 64-bit Cygwin environment in a manner preserving both symbolic links and file metadata:
 
-        $ cp -a /cygdrive/c/Documents\ and\ Settings/Administrator/.babun/cygwin/home/Administrator/.* ~/
+        $ cp -a /cygdrive/c/Documents\ and\ Settings/Administrator/.babun/cygwin-32/home/Administrator/.* ~/
 
 1. Copy all system-wide configuration files required by Babun in the same manner:
 
