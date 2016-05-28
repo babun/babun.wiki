@@ -24,7 +24,7 @@ The following instructions also apply to users manually installing Babun into ex
    1. Install Babun to the default location `C:\Documents and Settings\Administrator\.babun`.
 1. Else (i.e., if Babun has already been installed):
    1. Close all Babun processes, including all open shells and terminals.
-   1. Open the Windows Task Manager (e.g., via the traditional three-finger \<_Ctrl-Alt-Delete_\> salute).
+   1. Open the Windows Task Manager (e.g., via the traditional three-finger \<_Ctrl-Alt-Delete_\> salute or the easier <_Ctrl-Shift-Esc_>).
    1. Kill all running Babun daemons, typically identifiable by the telltale suffix `" *32"` (e.g., `"ssh-agent.exe *32"`, a common Babun daemon for SSH users).
    1. Close the Windows Task Manager.
 1. Open the Windows Explorer.
