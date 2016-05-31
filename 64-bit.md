@@ -40,7 +40,7 @@ The following instructions also apply to users manually installing Babun into ex
    1. Click "Next."
    1. Mark the following packages for installation by expanding the subtree containing each such package and clicking the "Skip" label adjacent to that package's name:
       1. Under the "Devel" subtree:
-         * git: Distributed version control system
+         * `git`.
       1. Under the "Editors" subtree:
          * The CLI editor of your choice (e.g., `vim`).
       1. Under the "Net" subtree:
