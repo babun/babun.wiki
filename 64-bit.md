@@ -77,6 +77,10 @@ The following instructions also apply to users manually installing Babun into ex
 
         $ rm -rf /usr/local/etc/babun/{external,home,installed,stamps}
 
+1. If you have permission issues when you run the steps below I found that there are acl settings preventing you from creating a new directory with permission to then modify it. If you encounter this then try this line:
+
+        $ setfacl -k /usr/local/etc/babun
+
 1. Reinstall Babun:
 
         $ bash -l /usr/local/etc/babun/source/babun-core/tools/init.sh
