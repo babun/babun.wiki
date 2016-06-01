@@ -92,7 +92,7 @@ The following instructions also apply to users manually installing Babun into ex
 
 1. Update installed cygwin version for babun:
 
-		$ uname -r | cut -d\( -f1 > $babun/installed/cygwin
+		$ uname -r | cut -d\( -f1 > /usr/local/etc/babun/installed/cygwin
 
 1. Close the 64-bit Cygwin terminal.
 1. Open a 64-bit Babun terminal (e.g., by double-clicking the existing `babun` icon previously installed to the desktop).		
