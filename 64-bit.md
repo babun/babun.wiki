@@ -7,7 +7,7 @@ Cygwin itself only [recently stabilized](https://www.cygwin.com/ml/cygwin-announ
 An official 64-bit Babun release is only in the [gestational planning stages](https://github.com/babun/babun/issues/405), which means several months to years (_not kidding_) away. Until that utopic Elysium of unicycle-riding unicorns arrives, users requiring 64-bit support are recommended to either:
 
 * **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official 64-bit Cygwin installer](https://www.cygwin.com/setup-x86_64.exe). Babun won't be available, of course, but Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
-* **(_Not recommended_.)** Manually install a new 64-bit Cygwin environment supporting Babun via the [[unofficial instructions below|#i-choose-the-hard-way]]. Babun will remain available in an unsupported manner liable to catastrophically fail and take all of your hard-earned data with it in a blazing fireball of glory. This approach is recommended _only_ for seasoned CLI veterans. (You know who you are. If the surnames Stallman and Torvalds mean nothing to you, this ain't you, babe.)
+* **(_Not recommended_.)** Manually install a new 64-bit Cygwin environment supporting Babun via the [[unofficial instructions below|64-bit#i-choose-the-hard-way]]. Babun will remain available in an unsupported manner liable to catastrophically fail and take all of your hard-earned data with it in a blazing fireball of glory. This approach is recommended _only_ for seasoned CLI veterans. (You know who you are. If the surnames Stallman and Torvalds mean nothing to you, this ain't you, babe.)
 
 ## I Choose the Hard Way
 
