@@ -2,7 +2,7 @@ Babun [officially lacks](https://github.com/babun/babun/issues/405) 64-bit suppo
 
 Cygwin itself only [recently stabilized](https://www.cygwin.com/ml/cygwin-announce/2013-07/msg00030.html) 64-bit support – a self-sacrificial act of superheroic volunteerism that should have happened sooner but, for all the standard reasons, didn't. **[Read:** _no money; no time._**]**
 
-## I Wants My 64-bit and I Wants It Now
+## I Want My 64-bit and I Want It Now
 
 An official 64-bit Babun release is only in the [gestational planning stages](https://github.com/babun/babun/issues/405), which means several months to years (_not kidding_) away. Until that utopic Elysium of unicycle-riding unicorns arrives, users requiring 64-bit support are recommended to either:
 
