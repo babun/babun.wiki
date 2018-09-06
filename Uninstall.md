@@ -19,3 +19,5 @@ cmd /c reg delete HKCU\Software\Classes\Directory\shell\babun /f
 cmd /c reg delete HKCU\Software\Classes\Drive\Background\Shell\babun /f
 cmd /c reg delete HKCU\Software\Classes\Drive\shell\babun /f
 ```
+
+Credits from [source](https://github.com/babun/babun/blob/master/babun-core/plugins/shell-here/exec.sh#L27-L36)
