@@ -17,5 +17,5 @@ If you don't, use cmd:
 cmd /c reg delete HKCU\Software\Classes\Directory\Background\shell\babun /f
 cmd /c reg delete HKCU\Software\Classes\Directory\shell\babun /f
 cmd /c reg delete HKCU\Software\Classes\Drive\Background\Shell\babun /f
-cmd /c reg HKCU\Software\Classes\Drive\shell\babun /f
+cmd /c reg delete HKCU\Software\Classes\Drive\shell\babun /f
 ```
