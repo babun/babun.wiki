@@ -1,4 +1,4 @@
-#Uninstall Windows Context Menu
+# Uninstall Windows Context Menu
 If you have Cygwin/bash:
 ```
 local keys=("HKCU\Software\Classes\Directory\Background\shell\babun"
