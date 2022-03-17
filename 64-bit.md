@@ -1,12 +1,12 @@
 Babun [officially lacks](https://github.com/babun/babun/issues/405) 64-bit support.
 
-Cygwin itself only [recently stabilized](https://www.cygwin.com/ml/cygwin-announce/2013-07/msg00030.html) 64-bit support – a self-sacrificial act of superheroic volunteerism that should have happened sooner but, for all the standard reasons, didn't. **[Read:** _no money; no time._**]**
+Cygwin itself only [recently stabilized](https://bit.ly/37DoqvQ) 64-bit support – a self-sacrificial act of superheroic volunteerism that should have happened sooner but, for all the standard reasons, didn't. **[Read:** _no money; no time._**]**
 
 ## I Want My 64-bit and I Want It Now
 
 An official 64-bit Babun release is only in the [gestational planning stages](https://github.com/babun/babun/issues/405), which means several months to years (_not kidding_) away. Until that utopic Elysium of unicycle-riding unicorns arrives, users requiring 64-bit support are recommended to either:
 
-* **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official 64-bit Cygwin installer](https://www.cygwin.com/setup-x86_64.exe). Babun won't be available, of course, but Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
+* **(Recommended.)** Manually install a new 64-bit Cygwin environment _not_ supporting Babun via the [official 64-bit Cygwin installer](https://bit.ly/37DoqvQ). Babun won't be available, of course, but Cygwin itself will be. This approach has the benefit of actually working in all other respects. (Which, you know, is kinda nice.)
 * **(_Not recommended_.)** Manually install a new 64-bit Cygwin environment supporting Babun via the [[unofficial instructions below|64-bit#i-choose-the-hard-way]]. Babun will remain available in an unsupported manner liable to catastrophically fail and take all of your hard-earned data with it in a blazing fireball of glory. This approach is recommended _only_ for seasoned CLI veterans. (You know who you are. If the surnames Stallman and Torvalds mean nothing to you, this ain't you, babe.)
 
 ## I Choose the Hard Way
@@ -20,7 +20,7 @@ The following instructions also apply to users manually installing Babun into ex
 **Let's begin.**
 
 1. If Babun has _not_ been installed:
-   1. Download and run the [official 32-bit Babun installer](http://projects.reficio.org/babun/download).
+   1. Download and run the [official 32-bit Babun installer](https://bit.ly/37DoqvQ).
    1. Install Babun to the default location `C:\Documents and Settings\Administrator\.babun`.
 1. Else (i.e., if Babun has already been installed):
    1. Close all Babun processes, including all open shells and terminals.
